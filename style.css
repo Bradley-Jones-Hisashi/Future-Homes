@@ -1,0 +1,185 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f8ff; /* soft blue */
+  color: #1f2937;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #ffffff;
+  border-bottom: 2px solid #cce5cc;
+}
+
+nav h1 {
+  color: #2e8b57; /* green */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #2e8b57;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 2rem;
+  padding: 2rem;
+  background: linear-gradient(90deg, #d0f0ff 0%, #ffffff 100%);
+}
+
+.hero img {
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.hero-text h2 {
+  color: #2e8b57;
+  font-size: 2rem;
+}
+
+/* Features Section */
+.features {
+  padding: 2rem;
+  background-color: #ffffff;
+}
+
+.features h2 {
+  color: #2563eb; /* blue */
+}
+
+.features ul {
+  list-style: square;
+  padding-left: 1.5rem;
+  color: #2e8b57;
+}
+
+/* Gallery Section */
+.gallery {
+  padding: 2rem;
+  background-color: #ffffff;
+}
+
+.gallery h2 {
+  color: #2563eb;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* Contact Section */
+.contact {
+  padding: 2rem;
+  background-color: #e6f9ec;
+  text-align: center;
+}
+
+.contact h2 {
+  color: #2e8b57;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #e6f9ec;
+  color: #2e8b57;
+}
+
+.gallery img {
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+button {
+  background-color: #2e8b57;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+button:hover {
+  box-shadow: 0 0 15px rgba(46, 139, 87, 0.6);
+}
+
+.section {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gallery img {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+button {
+  background-color: #2e8b57; /* eco-friendly green */
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+button:hover {
+  box-shadow: 0 0 15px rgba(46, 139, 87, 0.6);
+}
+
+.section {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

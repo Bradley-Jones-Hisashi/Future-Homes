@@ -1,0 +1,21 @@
+# Node (if used)
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.suo
+*.user
+*.cache
+
+# Build output
+dist/
+
+# Others
+.env

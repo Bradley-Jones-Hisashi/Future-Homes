@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Future Home – Contact</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="logo">FutureHomes</div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="concepts.html">Concepts</a>
+      <a href="technology.html">Technology</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Theme toggle button -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light and dark mode">
+      🌙
+    </button>
+  </header>
+
+  <!-- Contact / Project Info Section -->
+  <section class="section contact">
+    <h1>Contact & Project Info</h1>
+    <p>
+      This website, <strong>Future Home</strong>, is a class project for
+      the Web Design and Programming course. It explores how eco-friendly,
+      modern, and futuristic design ideas can be combined into one home.
+    </p>
+    <p>
+      Use the form below to share feedback, ask questions, or send your own
+      ideas for a future home. In a real project, this form could send an
+      email or save the message to a server.
+    </p>
+
+    <!-- Hidden iframe (for rubric requirement: send info back to an iframe) -->
+    <iframe
+      name="contact-target"
+      id="contact-target"
+      style="display:none; width:0; height:0; border:0;"
+    ></iframe>
+
+    <!-- Contact Form -->
+    <!-- Note: script.js will show a thank-you message and reset the form -->
+    <form action="contact.html" method="post" target="contact-target">
+      <label>
+        Name:
+        <input type="text" name="name" placeholder="Your name" required />
+      </label>
+
+      <label>
+        Email:
+        <input type="email" name="email" placeholder="you@example.com" required />
+      </label>
+
+      <label>
+        Subject:
+        <input type="text" name="subject" placeholder="Question, feedback, or idea" required />
+      </label>
+
+      <label>
+        Message:
+        <textarea name="message" placeholder="Share your ideas about a future home..." required></textarea>
+      </label>
+
+      <button type="submit" class="cta-button">Send Message</button>
+    </form>
+
+    <!-- JS writes the thank-you text into this element -->
+    <p id="form-message" class="form-message"></p>
+  </section>
+
+  <!-- Extra info section (optional but nice for presentation) -->
+  <section class="section">
+    <h2>About This Project</h2>
+    <p>
+      The goal of this project is to demonstrate the use of HTML, CSS,
+      responsive layouts, JavaScript, and multimedia in a single website.
+      The Future Home concept shows how technology and design can work
+      together to create spaces that are both comfortable and sustainable.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2025 Future Home Project</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/script.js" defer></script>
+</body>
+</html>

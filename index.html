@@ -2,61 +2,140 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Future Homes</title>
-  <link rel="stylesheet" href="style.css" />
+  <title>Future Home</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <!-- Navigation -->
-  <header>
-    <nav>
-      <h1>Future Homes</h1>
-      <ul>
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#features">Features</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+  <header class="site-header">
+    <div class="logo">Future Home</div>
+    <nav class="main-nav">
+      <a href="#hero">Home</a>
+      <a href="#concepts">Concept</a>
+      <a href="#technology">Technology</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
     </nav>
+
+    <!-- Theme toggle button -->
+    <button id="theme-toggle" class="theme-toggle" type="button">🌙 Dark</button>
   </header>
 
-  <!-- Hero Section -->
-  <section id="hero" class="hero">
-   
+    <section id="hero" class="hero">
     <div class="hero-text">
-      <h2>Welcome to the Future of Living</h2>
-      <p>Smart. Sustainable. Stylish.</p>
+      <h1>Eco-Friendly. Modern. Futuristic.</h1>
+      <p>
+        Discover home designs that blend sustainable living, smart technology,
+        and sleek futuristic style.
+      </p>
+      <a href="concepts.html" class="cta-button">Explore Concepts</a>
+    </div>
+
+    <!-- HERO SLIDESHOW WITH ARROWS + DOTS -->
+    <div class="hero-slider">
+      <div class="hero-slides">
+        <img src="Living-Room/Living-Room.png" class="slide active" alt="Futuristic living room" />
+        <img src="Bedroom/Bed-Room-2.png" class="slide" alt="Futuristic bedroom" />
+        <img src="Smart-Home-Exterior/Smart-Home-1.png" class="slide" alt="Smart home exterior" />
+        <img src="Green-rooftop-garden/Rooftop-garden-2.png" class="slide" alt="Green rooftop garden" />
+      </div>
+
+      <button class="hero-arrow hero-arrow-left" aria-label="Previous slide">&#10094;</button>
+      <button class="hero-arrow hero-arrow-right" aria-label="Next slide">&#10095;</button>
+
+      <div class="hero-dots"></div>
     </div>
   </section>
 
-  <!-- Features Section -->
-  <section id="features" class="features">
-    <h2>Key Features</h2>
-    <ul>
-      <li>Smart Home Technology</li>
-      <li>Solar Energy Integration</li>
-      <li>Eco-Friendly Materials</li>
-      <li>Modern Architectural Design</li>
+
+  <section id="concepts" class="section concepts">
+    <h2>Design Concept</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Eco-Friendly</h3>
+        <p>Solar panels, rainwater harvesting, and green roofs reduce the home’s environmental impact.</p>
+      </article>
+      <article class="card">
+        <h3>Modern Style</h3>
+        <p>Open floor plans, clean lines, and natural light make every space feel calm and organized.</p>
+      </article>
+      <article class="card">
+        <h3>Futuristic Tech</h3>
+        <p>Smart glass, AI-powered climate control, and automated systems adapt to your lifestyle.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="technology" class="section technology">
+    <h2>Smart & Green Technology</h2>
+    <ul class="tech-list">
+      <li>Smart glass windows that tint automatically</li>
+      <li>Rooftop gardens with moisture sensors</li>
+      <li>AI-controlled energy usage</li>
+      <li>Electric vehicle charging stations</li>
     </ul>
   </section>
 
-  <!-- Gallery Section -->
-  <section id="gallery" class="gallery">
-    <h2>Gallery of Future Homes</h2>
+  <section id="gallery" class="section gallery">
+    <h2>Visual Inspiration</h2>
     <div class="gallery-grid">
-      <img scr=""
+      <img src="Living-Room/Living-Room.png" alt="Futuristic living room">
+      <img src="Living-Room/Living-Room-2.png"></img>
+      <img src="Living-Room/Living-Room-3.png"></img>
+      <img src="Living-Room/Living-Room-4.png"></img>
+      <img src="Living-Room/Living-Room-5.png"></img>
+      <img src="Bedroom/Bed-Room.png" alt="Modern eco bedroom">
+      <img src="Bedroom/Bed-Room-2.png"></img>
+      <img src="Bedroom/Bed-Room-3.png"></img>
+      <img src="Bedroom/Bed-Room-4.png"></img>
+      <img src="Green-rooftop-garden/Rooftop-garden-2.png"></img>
+      <img src="Green-rooftop-garden/Rooftop-garden-3.png"></img>
+      <img src="Green-rooftop-garden/Rooftop-garden-4.png"></img>
+      <img src="Smart-Home-Exterior/Smart-Home-1.png"></img>
     </div>
+
+    <div style="margin-top: 2rem;">
+  <h3>Audio: Sunny Morning on Venus</h3>
+  <p style="max-width: 32rem;">
+    Enjoy a short audio track to imagine a peaceful morning in the Future Home, with soft light and calm energy.
+  </p>
+
+  <audio controls>
+        <source src="Audio/Sunny-Morning-on-Venus.m4a" type="audio/mp4" />
+        <!-- <source src="Sunny-Morning-on-Venus.m4a" type="audio/mp4" /> -->
+
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
   </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="contact">
-    <h2>Contact Us</h2>
-    <p>Interested in learning more? Reach out to us for collaboration.</p>
+  <section id="contact" class="section contact">
+    <h2>Contact / Project Info</h2>
+    <p>This section can be used to explain that this is a school project and how future homes could help our island / community.</p>
+    <form>
+      <label>
+        Name:
+        <input type="text" placeholder="Your name" />
+      </label>
+      <label>
+        Email:
+        <input type="email" placeholder="you@example.com" />
+      </label>
+      <label>
+        Message:
+        <textarea placeholder="Share your idea of a future home..."></textarea>
+      </label>
+      <button type="submit" class="cta-button">Send</button>
+    </form>
+
+    <!-- JS will write into this -->
+     <p id="form-message" class="form-message"></p>
   </section>
 
-  <!-- Footer -->
-  <footer>
-    <p>&copy; 2025 Future Homes Project | Web Design & Programming</p>
+  <footer class="site-footer">
+    <p>&copy; 2025 Future Homes Project</p>
+    <p class="project-note">Created as a class project for Northern Marianas College (Web Design &amp; Programming).</p>
   </footer>
+  <script src="js/script.js" defer></script>
 </body>
 </html>
